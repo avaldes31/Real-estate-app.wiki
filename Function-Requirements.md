@@ -10,4 +10,4 @@ ID | Requirements | Priority | Comment
 6 | Users should be able to comment on property listing | Low | None
 7 | Users should be able to contact agent for more information & viewing property | Low | Contact information
 8 | Users should be able to search for unique property listing | Medium | None
-9 | Users should be able count how many times a property listing has been viewed | Low | None
+9 | Users should be able to count how many times a property listing has been viewed | Low | None
